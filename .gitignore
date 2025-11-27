@@ -1,0 +1,6 @@
+venv/
+
+fer/data/
+
+__pycache__/
+*.pyc
